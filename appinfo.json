@@ -1,0 +1,16 @@
+{
+  "id": "com.stremio.webos",
+  "version": "1.0.0",
+  "vendor": "Stremio",
+  "type": "web",
+  "main": "index.html",
+  "title": "Stremio Web",
+  "icon": "icon.png",
+  "largeIcon": "icon160.png",
+  "bgImage": "background.png",
+  "splashBackground": "#1a1a2e",
+  "transparent": false,
+  "handlesRelaunch": false,
+  "noWindow": false,
+  "requiredMemory": 128
+}

@@ -1,0 +1,7 @@
+Package: com.stremio.webos
+Version: 1.0.0
+Section: multimedia
+Priority: optional
+Architecture: all
+Maintainer: Community
+Description: Stremio Web wrapper for LG webOS TV

@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "id": "com.stremio.webos",
+      "version": "1.0.0",
+      "type": "web",
+      "title": "Stremio Web",
+      "appDescription": "Stremio Web — stream movies, series and more directly via web.stremio.com. Supports Torrentio, Real-Debrid, and hundreds of other add-ons.",
+      "iconUri": "https://www.stremio.com/website/stremio-logo-small.png",
+      "sourceUrl": "https://web.stremio.com/",
+      "packageUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USER/stremio-webos/main/webosbrew/com.stremio.webos_1.0.0_all.ipk",
+      "ipkUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USER/stremio-webos/main/webosbrew/com.stremio.webos_1.0.0_all.ipk",
+      "ipkHash": {
+        "sha256": "ff9f2fbf566e29d25e520d3b743aae3bda3da2752ed5a7036f6a38d693588013"
+      },
+      "category": "media"
+    }
+  ]
+}

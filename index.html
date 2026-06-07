@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stremio Web</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #1a1a2e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: sans-serif;
+      color: #8458B3;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .logo { font-size: 48px; font-weight: 900; letter-spacing: -2px; }
+    .sub { font-size: 18px; opacity: 0.6; }
+    iframe {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: none;
+      z-index: 999;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">STREMIO</div>
+  <div class="sub">Loading...</div>
+  <iframe id="app" src="https://web.stremio.com/" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>
+  <script>
+    var iframe = document.getElementById('app');
+    iframe.onload = function() {
+      iframe.style.display = 'block';
+      document.body.style.display = 'none';
+    };
+    iframe.onerror = function() {
+      document.querySelector('.sub').textContent = 'Network error - check connection';
+    };
+    // Redirect directly
+    window.location.href = 'https://web.stremio.com/';
+  </script>
+</body>
+</html>
